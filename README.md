@@ -8,7 +8,7 @@
   <h3>Building AI systems that solve real-world problems.</h3>
 
   <p>
-    AI Engineer · Generative AI · AI Agents · Workflow Automation
+    AI Engineer · Generative AI · AI Agents · Workflow Automations
   </p>
 
   <a href="mailto:irfanm.ahmed04@gmail.com">
