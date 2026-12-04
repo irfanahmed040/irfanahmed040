@@ -178,54 +178,99 @@ Bilinear CNN for ultrasound image classification, published in **Springer LNNS (
 
 ---
 
-## GitHub Analytics
+## How I Build AI Systems
+
+```mermaid
+flowchart LR
+    A([User / Trigger]) --> B[FastAPI · Webhooks · n8n]
+    B --> C{Agent Router}
+    C -->|needs knowledge| D[(RAG · LlamaIndex · LightRAG)]
+    C -->|needs data| E[(BigQuery · SQL)]
+    C -->|needs action| F[Tools · APIs · Make.com]
+    D --> G[LLM: OpenAI · Gemini · Claude · Mistral]
+    E --> G
+    F --> G
+    G --> H([Answer · Dashboard · Voice · Workflow])
+
+    style A fill:#0F172A,stroke:#22D3EE,color:#fff
+    style C fill:#1D4ED8,stroke:#22D3EE,color:#fff
+    style G fill:#06B6D4,stroke:#0F172A,color:#0F172A
+    style H fill:#0F172A,stroke:#22D3EE,color:#fff
+```
+
+---
+
+## What I Bring to a Team
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+
+### 🚀 Ships to Production
+Not just notebooks. I've built and deployed LLM systems, agentic pipelines and automations used for real work.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### 🔍 Retrieval That Works
+RAG pipelines tuned for context quality: chunking, hybrid search, grounded answers over enterprise data.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### ⚙️ Automation Mindset
+n8n and Make.com workflows that replace hours of manual work, wired to LLMs, CRMs and APIs.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center">
+
+### 🎙️ Voice + Agents
+Tool-calling agents and voice interfaces that take actions, not just chat.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### 🧪 Research Depth
+Springer-published deep learning work (Bilinear CNN, ICICC-2025) and a quantum-classical hybrid CNN final-year project.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### 🔌 Model Agnostic
+Hands-on with OpenAI, Gemini, Anthropic and Mistral APIs, so I pick the right model for the job.
+
+</td>
+</tr>
+</table>
+
+---
+
+## Now Building
+
+| Focus | What I'm working on |
+|:--|:--|
+| 🤖 **Agents** | Reliable tool calling, planning, guardrails and evals |
+| 🔍 **RAG** | Better chunking, hybrid search, reranking |
+| 🎙️ **Voice** | Low-latency voice agents and local voice setups |
+| 🕸️ **Automation** | Scraping and browser automation with Playwright and Apify |
+| 📈 **Production** | Observability, cost and latency optimization |
+
+---
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=irfanahmed040&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=irfanahmed040&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8"/>
+## Got an AI problem worth solving?
 
-<br/>
-
-<img width="95%" src="https://streak-stats.demolab.com/?user=irfanahmed040&hide_border=true&background=0D1117&ring=22D3EE&fire=F78166&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E"/>
+<a href="mailto:irfanm.ahmed04@gmail.com">
+  <img src="https://img.shields.io/badge/📩_Email_Me-1D4ED8?style=for-the-badge&labelColor=0F172A" height="40"/>
+</a>
+<a href="https://www.linkedin.com/in/irfan-mohammed-ahmed-826306201/">
+  <img src="https://img.shields.io/badge/💼_Connect_on_LinkedIn-06B6D4?style=for-the-badge&labelColor=0F172A" height="40"/>
+</a>
 
 <br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=irfanahmed040&bg_color=0D1117&color=22D3EE&line=1D4ED8&point=FFFFFF&area=true&area_color=1D4ED8&hide_border=true"/>
-
-<br/>
-
-<img width="95%" src="https://github-profile-trophy.vercel.app/?username=irfanahmed040&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=7"/>
-
-</div>
-
----
-
-## Contribution Snake
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/irfanahmed040/irfanahmed040/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/irfanahmed040/irfanahmed040/output/github-snake.svg"/>
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/irfanahmed040/irfanahmed040/output/github-snake-dark.svg"/>
-</picture>
-</div>
-
----
-
-## Currently Levelling Up
-
-- 🧠 Reliable agents: tool calling, planning, guardrails, evals
-- 🔍 Better RAG: chunking, hybrid search, reranking, retrieval quality
-- 🎙️ Low-latency voice agents
-- ⚙️ Production AI: APIs, observability, cost and latency optimization
-
-## Let's Build Something
-
-Hiring for GenAI, agents, or automation work? I'd love to chat.
-**📩 irfanm.ahmed04@gmail.com**
-
-<div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=94A3B8&center=true&vCenter=true&width=600&lines=%22Build.+Experiment.+Improve.+Repeat.%22" alt="Footer quote"/>
 
