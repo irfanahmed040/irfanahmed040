@@ -1,7 +1,7 @@
 
 <!-- ==================== HEADER ==================== -->
 
-<div align="center"> 
+<div align="center">
 
   <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0F172A,50:1D4ED8,100:06B6D4&text=IRFAN%20AHMED&fontColor=FFFFFF&fontSize=55&fontAlignY=45&desc=AI%20ENGINEER%20%7C%20GENAI%20%7C%20AUTOMATION&descSize=15&descAlignY=65&animation=fadeIn" width="100%" alt="Irfan Ahmed profile banner"/>
 
