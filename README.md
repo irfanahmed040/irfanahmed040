@@ -1,279 +1,252 @@
-<!-- ==================== HEADER ==================== -->
+<!-- The visuals are SVGs in assets/: outlined type, animations play once. -->
 
-<div align="center"> 
+<a href="https://irfanmohammed.vercel.app"><img src="assets/hero.svg" width="100%" alt="Irfan Mohammed Ahmed — AI Engineer, Hyderabad, India"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:0F172A,50:1D4ED8,100:06B6D4&text=IRFAN%20MOHAMMED%20AHMED&fontColor=FFFFFF&fontSize=52&fontAlignY=42&desc=AI%20ENGINEER%20%7C%20GENAI%20%7C%20AGENTS%20%7C%20AUTOMATION&descSize=15&descAlignY=64&animation=twinkling" width="100%" alt="Irfan Ahmed banner"/>
+<h3 align="center">I build AI agents that ship.</h3>
 
-<a href="https://github.com/irfanahmed040">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=720&lines=Building+LLM+%26+agentic+systems+that+ship;RAG+pipelines+that+actually+retrieve+well;Automating+the+boring+with+n8n+%26+Make.com;Voice+agents%2C+APIs%2C+and+production+AI;Open+to+AI+Engineer+roles+%E2%80%94+let%27s+talk" alt="Typing animation"/>
-</a>
+<p align="center">Agentic pipelines, voice agents, and automations — running in production, not in notebooks.</p>
 
-<br/>
-
-<a href="mailto:irfanm.ahmed04@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335"/></a>
-<a href="https://www.linkedin.com/in/irfan-mohammed-ahmed-826306201/"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/></a>
-<a href="https://github.com/irfanahmed040?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0F172A?style=for-the-badge&logo=github&logoColor=white"/></a>
-<img src="https://komarev.com/ghpvc/?username=irfanahmed040&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/STATUS-OPEN_TO_WORK-22C55E?style=flat-square&labelColor=0F172A"/>
-<img src="https://img.shields.io/badge/BASE-HYDERABAD%2C_INDIA-3B82F6?style=flat-square&labelColor=0F172A"/>
-<img src="https://img.shields.io/badge/RELOCATION-OPEN-06B6D4?style=flat-square&labelColor=0F172A"/>
-
-</div>
-
----
-
-## `> whoami`
-
-```python
-class Irfan:
-    role        = "AI Engineer (GenAI · Agents · Automation)"
-    education   = "B.Tech in Artificial Intelligence, VJIT Hyderabad (CGPA 8.59)"
-    experience  = "6 months production AI at Tericsoft Technology Solutions"
-    publication = "Springer LNNS, ICICC-2025 (Bilinear CNN, thyroid cancer detection)"
-    building    = ["LLM apps", "Agentic pipelines", "RAG systems", "Voice agents"]
-    llm_apis    = ["OpenAI", "Gemini", "Anthropic", "Mistral"]
-    mantra      = "Build. Experiment. Improve. Repeat."
-
-    def available_for(self):
-        return "AI Engineer / GenAI Engineer / Automation roles"
-```
-
-I build practical AI systems: LLM applications, agents that call tools reliably, retrieval pipelines that return the right context, and automation workflows that save real hours. At Tericsoft I built and deployed these in production, not just in notebooks.
-
----
-
-## Tech Arsenal
-
-### Languages & Core
-<p>
-<img src="https://skillicons.dev/icons?i=py,js,bash,mysql,postgres&theme=dark"/>
+<p align="center">
+  <a href="https://irfanmohammed.vercel.app"><img src="assets/btn-portfolio.svg" height="40" alt="Portfolio"></a>
+  <a href="https://irfanmohammed.vercel.app/resume/Irfan_Mohammed_Ahmed_Resume.pdf"><img src="assets/btn-resume.svg" height="40" alt="Résumé"></a>
+  <a href="https://www.linkedin.com/in/irfan-mohammed-ahmed-826306201/"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
+  <a href="mailto:irfanm.ahmed04@gmail.com"><img src="assets/btn-email.svg" height="40" alt="Email"></a>
 </p>
 
-### GenAI, LLMs & Agents
-<p>
-<img src="https://img.shields.io/badge/LangChain-0F172A?style=for-the-badge&logo=langchain&logoColor=1C9A76"/>
-<img src="https://img.shields.io/badge/LlamaIndex-0F172A?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/LightRAG-0F172A?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenAI_API-0F172A?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gemini-0F172A?style=for-the-badge&logo=googlegemini&logoColor=8E75B2"/>
-<img src="https://img.shields.io/badge/Anthropic-0F172A?style=for-the-badge&logo=anthropic&logoColor=D97757"/>
-<img src="https://img.shields.io/badge/Mistral-0F172A?style=for-the-badge&logo=mistralai&logoColor=FA520F"/>
-<img src="https://img.shields.io/badge/Hugging_Face-0F172A?style=for-the-badge&logo=huggingface&logoColor=FFD21E"/>
-<img src="https://img.shields.io/badge/Llama_3-0F172A?style=for-the-badge&logo=meta&logoColor=0467DF"/>
+<p align="center"><sub>AI Engineer &nbsp;·&nbsp; Agentic AI Developer &nbsp;·&nbsp; n8n Automations Builder &nbsp;·&nbsp; AI Voice Agents Builder &nbsp;·&nbsp; Python Developer &nbsp;·&nbsp; Robotics Enthusiast</sub></p>
+
+<br>
+
+<img src="assets/title-about.svg" width="100%" alt="01 — the human in the loop · About">
+
+I'm an AI engineer who builds systems that work in the real world — not just in notebooks. My focus is the space where generative AI meets automation: multi-agent systems that reason, retrieve, and act on their own. I've shipped voice agents that make real phone calls — booking appointments, running feedback surveys — with no human in the loop, and agentic pipelines that turned multi-hour manual processes into minutes. I work across the full stack of AI development, from prompt engineering and model integration to FastAPI backends. Off the keyboard, I build robotic arms and racing simulators — hardware fused with intelligent control.
+
+| Focus | Currently | Degree | Based in |
+| :-- | :-- | :-- | :-- |
+| Agentic AI & Automation | FDE Intern @ Altaric Consulting | B.Tech AI — VJIT '26 | Hyderabad, India |
+
+> *The best engineers don't just write code — they engineer outcomes.*
+
+<br>
+
+<img src="assets/title-experience.svg" width="100%" alt="02 — where the work happens · Experience">
+
+### Forward Deployed Engineer Intern
+
+**Altaric Consulting, Hyderabad** &nbsp;·&nbsp; <sub>AUGUST 2026 — PRESENT</sub>
+
+- Part of the founding team building a social discovery app that helps people relocating to new cities or countries make friends, discover like-minded people, and find companions for local activities
+- Contributing to product development and technical implementation, building features that help users discover people nearby, connect over shared interests, and turn online interactions into real-world friendships
+
+`Product Planning` `Development` `Debugging` `Testing` `Deployment` `Team Coordination`
+
+### AI & Automations Intern
+
+**Tericsoft Technology Solutions, Hyderabad** &nbsp;·&nbsp; <sub>FEB 2026 — JULY 2026</sub>
+
+- Built an AI assistant for the CTO that connects engineering data from GitHub, Jira, Keka HR, WhatsApp, and 35 BigQuery tables, making project and team insights accessible through natural-language queries
+- Redesigned the assistant's retrieval system, cutting response times from 15–20 seconds to 2–3 seconds while reducing AI inference costs
+- Independently built an end-to-end n8n SEO automation workflow that researches competitor pages, identifies and evaluates keywords, generates an editable blog checklist for human review, and produces blog content after approval
+- Integrated multiple LLMs, voice AI platforms, APIs, and business tools to automate workflows across internal operations and client-facing projects
+
+`LLMs` `RAG` `Voice AI` `n8n Agentic Workflows`
+
+<br>
+
+<img src="assets/title-projects.svg" width="100%" alt="My Projects">
+
+<a href="https://github.com/irfanahmed040/n8n-Blog-Writing-Workflow"><img src="assets/project-01.svg" width="100%" alt="01 · Autonomous SEO Blog Pipeline — Research → strategy → publish, on autopilot"></a>
+
+**Impact —** Actively used at Tericsoft to research, write, and publish blogs live on tericsoft.com — a multi-hour manual process cut to minutes.
+
+`n8n` `GPT-4.1` `GPT-4.1 mini` `LLaMA 3.1 8B` `Groq` `DataForSEO` `Google Sheets` `GitHub Gists` `Notion` `JavaScript`
+
+[GitHub ↗](https://github.com/irfanahmed040/n8n-Blog-Writing-Workflow) &nbsp;·&nbsp; [Notion Docs ↗](https://fanatical-fog-322.notion.site/SEO-Automation-2f611c48ddd7807393a1d2d872b47264?pvs=74) &nbsp;·&nbsp; [Watch Video ↗](https://drive.google.com/file/d/1M7CDPYNlVqN9M83QZpv5wfRECyHTdta_/preview)
+
+<details>
+<summary><b>Full spec</b></summary>
+
+**Problem —** Publishing one SEO blog post meant hours of SERP research, competitor analysis, planning, and writing — per post.
+
+**Built —** An autonomous n8n workflow that scrapes live top-ranking pages via DataForSEO, then chains three models — LLaMA 3.1 8B for extraction, GPT-4.1 mini for filtering, GPT-4.1 for strategy and final writing — with human review kept at exactly two checkpoints: the content plan and the final draft.
+
+- Live SERP + competitor scraping before a single word is written
+- Multi-model chain matched to task: extraction, filtering, strategy, writing
+- Human-in-the-loop only at the two decisions that matter
+- Published output live on tericsoft.com
+
+</details>
+
+<br>
+
+<a href="https://irfanmohammed.vercel.app/#work"><img src="assets/project-02.svg" width="100%" alt="02 · Engineering Team Analytics Platform — Ask your org anything, in plain English"></a>
+
+**Impact —** An 11-chart productivity dashboard plus a freeform NL→SQL chat — managers get instant, accurate team insights instead of hours of manual reporting.
+
+`Python` `Streamlit` `LightRAG` `Llama 4 Scout` `Gemini 2.5 Flash` `Mistral Large` `Groq` `Google BigQuery` `SentenceTransformers` `Plotly` `asyncio`
+
+<sub>SOURCE CONFIDENTIAL</sub>
+
+<details>
+<summary><b>Full spec</b></summary>
+
+**Problem —** Engineering managers at Tericsoft stitched together reports by hand across GitHub, Jira, and Keka HR — hours of cross-platform digging for every question.
+
+**Built —** A four-model agentic pipeline over 35 live BigQuery tables: LightRAG retrieves schema, Gemini 2.5 Flash writes SQL, BigQuery executes, Mistral Large visualises — one conversational turn. SQL is dry-run validated and auto-repaired by Gemini up to five times on failure. A custom LoopAgnosticLock solved an asyncio conflict where LightRAG's module-level locks bound to the wrong Streamlit event loop.
+
+- 4-model pipeline: LightRAG → Gemini 2.5 Flash → BigQuery → Mistral Large
+- Self-healing SQL: dry-run validated, auto-repaired up to 5×
+- 11-chart dashboard: productivity scores, code churn, risk register
+- Custom LoopAgnosticLock for cross-page asyncio safety in Streamlit
+
+</details>
+
+<br>
+
+<a href="https://drive.google.com/file/d/1QDX9KHOsEtiCych9ODAjbhwHGFU9NuCn/preview"><img src="assets/project-03.svg" width="100%" alt="03 · Doctor Appointment Voice Agent — The clinic&#x27;s front desk, minus the front desk"></a>
+
+**Impact —** 24/7 appointment booking with zero humans on the clinic side and zero operational cost per booking.
+
+`ElevenLabs` `Make.com` `Cal.com` `Webhooks` `HTML/CSS/JS`
+
+[Watch Demo ↗](https://drive.google.com/file/d/1QDX9KHOsEtiCych9ODAjbhwHGFU9NuCn/preview)
+
+<details>
+<summary><b>Full spec</b></summary>
+
+**Problem —** Appointment booking needs a human on the phone during clinic hours — and stops the moment they go home.
+
+**Built —** An ElevenLabs conversational agent wired to Cal.com through Make.com webhooks. A check_availability tool returns the nearest open slot in real time; the agent collects name, email, and phone, reads everything back for verbal confirmation, then a book_appointment tool creates the booking. Shipped with a custom branded patient-facing clinic frontend.
+
+- Real-time slot lookup: webhook → Make.com → Cal.com → agent
+- Verbal read-back confirmation before anything is booked
+- End-to-end booking created directly in Cal.com
+- Custom branded clinic frontend for patients
+
+</details>
+
+<br>
+
+<a href="https://drive.google.com/file/d/1tHY-4s50FaOYREoo2Sm4IulfliPRvfKb/preview"><img src="assets/project-04.svg" width="100%" alt="04 · Dealership Outbound Call Agent — Every customer called. No staff involved."></a>
+
+**Impact —** 100% follow-up coverage with zero human effort after the sale — every call's transcript, AI summary, duration, and recording URL logged back to Sheets automatically.
+
+`ElevenLabs` `Make.com` `Google Sheets` `Twilio` `Gemini 2.5 Flash` `Webhooks`
+
+[Listen to Call ↗](https://drive.google.com/file/d/1tHY-4s50FaOYREoo2Sm4IulfliPRvfKb/preview)
+
+<details>
+<summary><b>Full spec</b></summary>
+
+**Problem —** Post-purchase follow-up calls at a car dealership were manual — so they happened inconsistently or not at all.
+
+**Built —** A pipeline where adding a customer row to Google Sheets instantly triggers a personalised outbound call via ElevenLabs and Twilio — the agent greets the customer by name, references their exact car and purchase date, and runs a structured 3-question satisfaction survey conversationally.
+
+- Sheets row → instant personalised call, no trigger button
+- Personalised per customer: name, car model, purchase date
+- 3-question voice survey: score (1–10), process feedback, suggestions
+- Full auto-logging: transcript, summary, duration, recording URL
+
+</details>
+
+<br>
+
+<a href="https://irfanmohammed.vercel.app/#work"><img src="assets/project-05.svg" width="100%" alt="05 · Thyroid Cancer Detection — Bilinear CNN — Published research · ICICC-2025, Springer"></a>
+
+**Impact —** Peer-reviewed and published in the Proceedings of ICICC-2025 by Springer LNNS (ISSN 2367-3389).
+
+`Python` `TensorFlow` `VGG16` `OpenCV` `NumPy` `XML Parsing`
+
+<details>
+<summary><b>Full spec</b></summary>
+
+**Problem —** TIRADS grading of thyroid nodules in ultrasound depends on fine-grained texture differences that are hard to classify reliably.
+
+**Built —** A bilinear CNN with a dual VGG16 backbone that captures the fine-grained texture features critical for nodule classification, aligned with the clinically established TIRADS scoring system. XML-based ROI extraction and dataset augmentation improved generalisation on limited medical data.
+
+- Dual VGG16 bilinear architecture for fine-grained texture
+- Output aligned with clinical TIRADS diagnostic standards
+- XML-based ROI extraction + augmentation for small medical datasets
+- Published in Springer LNNS — internationally peer-reviewed
+
+</details>
+
+<br>
+
+<a href="https://irfanmohammed.vercel.app/#work"><img src="assets/project-06.svg" width="100%" alt="06 · Colour-Sorting Robotic Arm — Detect, classify, pick, place — hands off"></a>
+
+**Impact —** A fully autonomous sorting loop — detects, classifies, picks, and places with no manual input once calibrated.
+
+`Arduino Uno` `C++` `TCS3200` `Servo Motors` `Electromagnet`
+
+<details>
+<summary><b>Full spec</b></summary>
+
+**Problem —** Sorting objects by colour is a repetitive manual task that's trivially automatable — with the right sensing and actuation loop.
+
+**Built —** An Arduino Uno system: a TCS3200 colour sensor handles real-time RGB detection and classification, servo motors drive precise multi-axis arm positioning, and an electromagnet grips and releases objects without contact.
+
+- TCS3200 real-time RGB detection and classification
+- Servo-driven multi-axis positioning
+- Electromagnet for contactless grip and release
+- Zero-touch operation after calibration
+
+</details>
+
+<br>
+
+<a href="https://irfanmohammed.vercel.app/#work"><img src="assets/project-07.svg" width="100%" alt="07 · Racing Simulator Rig — Sim-racing hardware at a fraction of retail"></a>
+
+**Impact —** A realistic sim-racing experience at a fraction of commercial cost — plug-and-play with any console or PC.
+
+`Electronics` `Potentiometers` `Gaming Controller PCB` `Custom Fabrication`
+
+<details>
+<summary><b>Full spec</b></summary>
+
+**Problem —** Commercial sim-racing rigs cost more than most people will pay to find out if they love the hobby.
+
+**Built —** A custom peripheral on a repurposed gaming-controller motherboard: a handcrafted steering wheel with paddle shifters and control buttons, plus potentiometer-based pedals delivering analogue throttle, brake, and clutch. Chassis, wiring, and calibration all fabricated from scratch.
+
+- Handcrafted wheel with paddle shifters and control buttons
+- Potentiometer pedals: analogue throttle, brake, clutch
+- Repurposed controller PCB — plug-and-play everywhere
+- Fabricated end to end: chassis, wiring, calibration
+
+</details>
+
+<br>
+
+<img src="assets/title-skills.svg" width="100%" alt="04 — the toolchain · Skill Graph">
+
+<img src="assets/skills.svg" width="100%" alt="Skill graph: IMA at the centre, linked to 6 clusters of tools">
+
+<details>
+<summary><b>Skill list</b></summary>
+
+**LLM & Generative AI** — LangChain · OpenAI API · Gemini · Anthropic · RAG · LightRAG · FAISS · SentenceTransformers · HuggingFace · Ollama · Prompt Engineering
+
+**Agentic AI & Automation** — n8n · Make.com · Agentic Workflows · Claude Code · ElevenLabs Voice AI · Twilio
+
+**Languages & Frameworks** — Python · Java · C · FastAPI · Streamlit · JavaScript
+
+**Data & Analytics** — MySQL · Google BigQuery · Power BI · Pandas · NumPy
+
+**Hardware & Robotics** — Arduino · Sensors & Servos · Custom Fabrication
+
+**Tooling & Deploy** — GitHub · Docker · Vercel
+
+</details>
+
+<br>
+
+<p align="center"><a href="mailto:irfanm.ahmed04@gmail.com"><b>irfanm.ahmed04@gmail.com</b></a></p>
+
+<p align="center">
+  <a href="mailto:irfanm.ahmed04@gmail.com"><img src="assets/btn-email.svg" height="40" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/irfan-mohammed-ahmed-826306201/"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
+  <a href="https://irfanmohammed.vercel.app/resume/Irfan_Mohammed_Ahmed_Resume.pdf"><img src="assets/btn-resume.svg" height="40" alt="Résumé"></a>
+  <a href="https://irfanmohammed.vercel.app"><img src="assets/btn-portfolio.svg" height="40" alt="Portfolio"></a>
 </p>
-<p>
-<img src="https://img.shields.io/badge/RAG-1D4ED8?style=flat-square"/>
-<img src="https://img.shields.io/badge/Agentic_Workflows-1D4ED8?style=flat-square"/>
-<img src="https://img.shields.io/badge/Tool_Calling-1D4ED8?style=flat-square"/>
-<img src="https://img.shields.io/badge/Prompt_Engineering-1D4ED8?style=flat-square"/>
-<img src="https://img.shields.io/badge/Voice_Agents-1D4ED8?style=flat-square"/>
-<img src="https://img.shields.io/badge/Text--to--SQL-1D4ED8?style=flat-square"/>
-<img src="https://img.shields.io/badge/Embeddings_%26_Vector_Search-1D4ED8?style=flat-square"/>
-<img src="https://img.shields.io/badge/LLM_Evaluation-1D4ED8?style=flat-square"/>
-</p>
 
-### Machine Learning & Deep Learning
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark"/>
-<img src="https://img.shields.io/badge/Computer_Vision-0F172A?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/CNNs-0F172A?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Medical_Imaging-0F172A?style=for-the-badge&logoColor=white"/>
-</p>
-
-### Backend, Data & Cloud
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,gcp,docker,postman&theme=dark"/>
-<img src="https://img.shields.io/badge/BigQuery-0F172A?style=for-the-badge&logo=googlebigquery&logoColor=669DF6"/>
-<img src="https://img.shields.io/badge/Power_BI-0F172A?style=for-the-badge&logo=powerbi&logoColor=F2C811"/>
-<img src="https://img.shields.io/badge/REST_APIs-0F172A?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Webhooks-0F172A?style=for-the-badge&logoColor=white"/>
-</p>
-
-### Automation & Low-Code
-<p>
-<img src="https://img.shields.io/badge/n8n-0F172A?style=for-the-badge&logo=n8n&logoColor=EA4B71"/>
-<img src="https://img.shields.io/badge/Make.com-0F172A?style=for-the-badge&logo=make&logoColor=6D00CC"/>
-<img src="https://img.shields.io/badge/Web_Scraping-0F172A?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/CRM_%26_API_Integrations-0F172A?style=for-the-badge&logoColor=white"/>
-</p>
-
-### Tools
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,arduino&theme=dark"/>
-</p>
-
-<!-- Trim anything above you wouldn't be comfortable being quizzed on in an interview. -->
-
----
-
-## Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🔎 AI-Powered SEO Automation
-End-to-end **n8n** workflow for competitor research and content generation.
-
-- Scrapes and analyzes competitor blogs
-- Evaluates keyword opportunities
-- Generates an editable blog checklist
-- Produces the full blog post once the checklist is approved
-
-`n8n` `LLMs` `Web Scraping` `SEO`
-
-</td>
-<td width="50%" valign="top">
-
-### 📊 Engineering Data AI Assistant
-LLM assistant that lets teams talk to their engineering data.
-
-- Retrieval + data-querying workflows over enterprise data
-- Natural-language questions to SQL
-- Turns results into productivity insights and dashboards
-
-`LLMs` `LightRAG` `BigQuery` `SQL`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 Generative AI Chatbot
-Conversational app on open-source models.
-
-- Llama 3 for generation
-- Hugging Face inference
-- Interactive Gradio UI
-
-`Python` `Llama 3` `Hugging Face` `Gradio`
-
-</td>
-<td width="50%" valign="top">
-
-### 🧬 Thyroid Cancer Detection (Published)
-Bilinear CNN for ultrasound image classification, published in **Springer LNNS (ICICC-2025)**.
-
-- Medical image classification
-- Fine-grained pattern recognition in ultrasound scans
-
-`Python` `Deep Learning` `Computer Vision`
-
-</td>
-</tr>
-</table>
-
----
-
-## Experience
-
-| | |
-|---|---|
-| **AI / Automation Intern** · Tericsoft Technology Solutions | Built and deployed LLM systems, agentic pipelines, RAG, voice agents and automation workflows in production (~6 months) |
-| **Freelance Technical Implementation** · Infinite360 Tech Academy | Automation and technical implementation work |
-| **B.Tech, Artificial Intelligence** · VJIT, Hyderabad | CGPA 8.59 · Graduating June 2026 |
-
----
-
-## How I Build AI Systems
-
-```mermaid
-flowchart LR
-    A([User / Trigger]) --> B[FastAPI · Webhooks · n8n]
-    B --> C{Agent Router}
-    C -->|needs knowledge| D[(RAG · LlamaIndex · LightRAG)]
-    C -->|needs data| E[(BigQuery · SQL)]
-    C -->|needs action| F[Tools · APIs · Make.com]
-    D --> G[LLM: OpenAI · Gemini · Claude · Mistral]
-    E --> G
-    F --> G
-    G --> H([Answer · Dashboard · Voice · Workflow])
-
-    style A fill:#0F172A,stroke:#22D3EE,color:#fff
-    style C fill:#1D4ED8,stroke:#22D3EE,color:#fff
-    style G fill:#06B6D4,stroke:#0F172A,color:#0F172A
-    style H fill:#0F172A,stroke:#22D3EE,color:#fff
-```
-
----
-
-## What I Bring to a Team
-
-<table>
-<tr>
-<td width="33%" valign="top" align="center">
-
-### 🚀 Ships to Production
-Not just notebooks. I've built and deployed LLM systems, agentic pipelines and automations used for real work.
-
-</td>
-<td width="33%" valign="top" align="center">
-
-### 🔍 Retrieval That Works
-RAG pipelines tuned for context quality: chunking, hybrid search, grounded answers over enterprise data.
-
-</td>
-<td width="33%" valign="top" align="center">
-
-### ⚙️ Automation Mindset
-n8n and Make.com workflows that replace hours of manual work, wired to LLMs, CRMs and APIs.
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top" align="center">
-
-### 🎙️ Voice + Agents
-Tool-calling agents and voice interfaces that take actions, not just chat.
-
-</td>
-<td width="33%" valign="top" align="center">
-
-### 🧪 Research Depth
-Springer-published deep learning work (Bilinear CNN, ICICC-2025) and a quantum-classical hybrid CNN final-year project.
-
-</td>
-<td width="33%" valign="top" align="center">
-
-### 🔌 Model Agnostic
-Hands-on with OpenAI, Gemini, Anthropic and Mistral APIs, so I pick the right model for the job.
-
-</td>
-</tr>
-</table>
-
----
-
-## Now Building
-
-| Focus | What I'm working on |
-|:--|:--|
-| 🤖 **Agents** | Reliable tool calling, planning, guardrails and evals |
-| 🔍 **RAG** | Better chunking, hybrid search, reranking |
-| 🎙️ **Voice** | Low-latency voice agents and local voice setups |
-| 🕸️ **Automation** | Scraping and browser automation with Playwright and Apify |
-| 📈 **Production** | Observability, cost and latency optimization |
-
----
-
-<div align="center">
-
-## Got an AI problem worth solving?
-
-<a href="mailto:irfanm.ahmed04@gmail.com">
-  <img src="https://img.shields.io/badge/📩_Email_Me-1D4ED8?style=for-the-badge&labelColor=0F172A" height="40"/>
-</a>
-<a href="https://www.linkedin.com/in/irfan-mohammed-ahmed-826306201/">
-  <img src="https://img.shields.io/badge/💼_Connect_on_LinkedIn-06B6D4?style=for-the-badge&labelColor=0F172A" height="40"/>
-</a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=94A3B8&center=true&vCenter=true&width=600&lines=%22Build.+Experiment.+Improve.+Repeat.%22" alt="Footer quote"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:06B6D4,50:1D4ED8,100:0F172A&section=footer&animation=twinkling" width="100%"/>
-
-</div>
+<p align="center"><sub>Designed &amp; built by Irfan Mohammed Ahmed · © 2026 · Hyderabad, India</sub></p>
